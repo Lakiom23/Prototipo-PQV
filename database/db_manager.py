@@ -1,5 +1,5 @@
 import sqlite3
-
+#prueba de commit
 DB_PATH = "despachos_urea.db"
 
 def init_db():
